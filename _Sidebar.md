@@ -2,9 +2,9 @@ Engine
 
 ![C] [BaseGame](https://github.com/coldbite/Engine/wiki/BaseGame)
 
-<table>
+<table class="a">
   <tr>
-    <td colspan="2"><small>Legend:</small></td>
+    <th colspan="2" align="left"><small>Legend</small></th>
   </tr>
   <tr>
     <td><small>Icon</small></td>
