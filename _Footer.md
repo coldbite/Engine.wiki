@@ -1,1 +1,1 @@
-Test
+Copyright &copy; 2024. All Rights Reserved | OpenSource under [MIT License](https://github.com/coldbite/Engine/blob/master/LICENSE) | [https://coldbite.dub.pm](https://coldbite.dub.pm)
